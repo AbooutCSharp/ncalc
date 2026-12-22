@@ -1,7 +1,8 @@
 ## Fork 同步记录 · 2026-12-22
 
 - 同步前的 Fork 提交为 [`d2fbbdbf5306801a37aa362faada4cfce6ee558a`](https://github.com/ncalc/ncalc/commit/d2fbbdbf5306801a37aa362faada4cfce6ee558a)。
-- 当前基于正式发布版 v7.7.0，对应提交为 [`79b24078670020619f5a074df144239a8606de62`](https://github.com/ncalc/ncalc/commit/79b24078670020619f5a074df144239a8606de62)。
+- 回溯版本采用正式发布版 v7.7.0，对应提交为 [`79b24078670020619f5a074df144239a8606de62`](https://github.com/ncalc/ncalc/commit/79b24078670020619f5a074df144239a8606de62)。
+- 当前代码已同步至 ncalc/ncalc 的 master 分支提交 [`62364696dba16342532deae20e5af26355cbba07`](https://github.com/ncalc/ncalc/commit/62364696dba16342532deae20e5af26355cbba07)。除本段记录外，文件内容与该提交一致。
 
 ----
 
